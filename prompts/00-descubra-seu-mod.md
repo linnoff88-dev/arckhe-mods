@@ -2,7 +2,7 @@
 
 Cole numa sessão do Claude Code (terminal ou aba Code do app desktop). O Claude faz até 8 perguntas, uma por vez, dá nota aos mods para o seu jeito de trabalhar e devolve um top 3 com o primeiro passo. Ele **só aconselha**: não instala nada.
 
-> Adaptado do prompt "Find my best Claude Mods" (de terceiros, divulgado como guia gratuito; original no [Claude Mods Starter Kit](https://github.com/linnoff88-dev/claude-mods-starter-kit/blob/main/prompts-extra/find-my-best-claude-mods.pt.md)). Aqui a biblioteca tem os 18 mods deste kit primeiro e, como alternativa, os equivalentes de outros kits. Comandos de instalação conferidos em 05/10/2026, no Claude Code 2.1.289.
+> Adaptado do prompt "Find my best Claude Mods" (de terceiros, divulgado como guia gratuito; original no [Claude Mods Starter Kit](https://github.com/linnoff88-dev/arckhe-claude-mods-starter-kit/blob/main/prompts-extra/find-my-best-claude-mods.pt.md)). Aqui a biblioteca tem os 18 mods deste kit primeiro e, como alternativa, os equivalentes de outros kits. Comandos de instalação conferidos em 05/10/2026, no Claude Code 2.1.289.
 
 Copie tudo o que está dentro do bloco:
 
@@ -76,5 +76,5 @@ Regras: mods não ficam numa caixa fechada; rodam com o meu acesso (arquivos, ch
 ## Depois
 
 - **Não lembra dos seus hábitos?** Rode antes o [01 · Descubra os 5 mods que você precisa](01-auditoria-sugira-5-mods.md): o Claude lê suas últimas sessões e sugere.
-- **O top 1 não existe pronto?** Use [02 · previsão do contexto](02-criar-mod-previsao-do-contexto.md) ou [03 · freio de mão](03-criar-mod-freio-de-mao.md) como modelo, ou os prompts do [Claude Mods Starter Kit](https://github.com/linnoff88-dev/claude-mods-starter-kit/tree/main/prompts) e do [prompts-extra](https://github.com/linnoff88-dev/claude-mods-starter-kit/tree/main/prompts-extra). Para construir: digite `/plugin-authoring` no Claude Code.
+- **O top 1 não existe pronto?** Use [02 · previsão do contexto](02-criar-mod-previsao-do-contexto.md) ou [03 · freio de mão](03-criar-mod-freio-de-mao.md) como modelo, ou os prompts do [Claude Mods Starter Kit](https://github.com/linnoff88-dev/arckhe-claude-mods-starter-kit/tree/main/prompts) e do [prompts-extra](https://github.com/linnoff88-dev/arckhe-claude-mods-starter-kit/tree/main/prompts-extra). Para construir: digite `/plugin-authoring` no Claude Code.
 - Regras e pegadinhas de quem constrói: [docs/COMO-FAZER-UM-MOD.md](../docs/COMO-FAZER-UM-MOD.md).

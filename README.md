@@ -64,7 +64,7 @@ Troque `freio-de-mao` pelo mod que quiser (tabela abaixo). Depois abra uma sess�
 |---|---|---|
 | [tradutor-acoes](mods/tradutor-acoes) | Explica em português simples cada ação ("Editando arquivo X"), sem esconder o comando real | `/tradutor` |
 | [mapa-calor](mods/mapa-calor) | Mapa das pastas do projeto por quantidade/tamanho | `/mapa` |
-| [tema-arckhe](mods/tema-arckhe) | Rodapé com marca, projeto e hora, para lives | `/tema on` |
+| [tema-arckhe](https://linnoff88-dev.github.io/arckhe-mods/) | Rodapé com marca, projeto e hora, para lives | `/tema on` |
 | [bichinho](mods/bichinho) | Um bichinho que "come" os arquivos lidos (só por diversão) | `/bichinho on` |
 
 Cada pasta tem um README com comandos, opções e **limites honestos** do mod.

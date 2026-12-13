@@ -64,7 +64,7 @@ Cambia `freio-de-mao` (freno de mano) por el mod que quieras (tabla de abajo). D
 |---|---|---|
 | [tradutor-acoes](mods/tradutor-acoes) | (traductor de acciones) Explica en español sencillo cada acción ("Editando archivo X"), sin esconder el comando real | `/tradutor` |
 | [mapa-calor](mods/mapa-calor) | (mapa de calor) Mapa de las carpetas del proyecto por cantidad/tamaño | `/mapa` |
-| [tema-arckhe](mods/tema-arckhe) | (tema ARCKHÉ AI) Pie de pantalla con marca, proyecto y hora, para transmisiones en vivo | `/tema on` |
+| [tema-arckhe](https://linnoff88-dev.github.io/arckhe-mods/) | (tema ARCKHÉ AI) Pie de pantalla con marca, proyecto y hora, para transmisiones en vivo | `/tema on` |
 | [bichinho](mods/bichinho) | (mascotita) Una mascotita que "se come" los archivos leídos (solo por diversión) | `/bichinho on` |
 
 Cada carpeta tiene un README (en portugués) con comandos, opciones y **límites honestos** del mod.

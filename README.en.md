@@ -64,7 +64,7 @@ Replace `freio-de-mao` (handbrake) with the mod you want (table below). Then ope
 |---|---|---|
 | [tradutor-acoes](mods/tradutor-acoes) (action translator) | Explains each action in plain language ("Editing file X"), without hiding the real command | `/tradutor` |
 | [mapa-calor](mods/mapa-calor) (heat map) | A map of the project folders by count/size | `/mapa` |
-| [tema-arckhe](mods/tema-arckhe) (ARCKHÉ AI theme) | A footer with brand, project and time, for live streams | `/tema on` |
+| [tema-arckhe](https://linnoff88-dev.github.io/arckhe-mods/) (ARCKHÉ AI theme) | A footer with brand, project and time, for live streams | `/tema on` |
 | [bichinho](mods/bichinho) (little pet) | A little pet that "eats" the files you read (just for fun) | `/bichinho on` |
 
 Each folder has a README with the mod's commands, options and **honest limits**.
