@@ -1,12 +1,12 @@
-# inema-mods — Kit INEMA de mods do Claude Code
+# inema-mods — Kit ARCKHÉ AI de mods do Claude Code
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![inema-mods — Kit INEMA de mods do Claude Code](guia/assets/banner.jpg)](https://inematds.github.io/inema-mods/guia/)
+[![inema-mods — Kit ARCKHÉ AI de mods do Claude Code](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mods/guia/)
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/inema-mods/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-mods/guia/**
 
 **18 mods prontos, em português**, para o Claude Code: proteções contra estrago, um painel do contexto, recibo do que foi criado e outros. Cada mod é um acessório: você liga, usa e desliga quando quiser, sem mexer no motor.
 
@@ -17,7 +17,7 @@ Testado no **Claude Code 2.1.289** (terminal e app desktop). A API de mods ainda
 ## Instalar (2 comandos)
 
 ```bash
-claude plugin marketplace add inematds/inema-mods
+claude plugin marketplace add linnoff88-dev/inema-mods
 claude plugin install freio-de-mao@inema-mods
 ```
 
@@ -64,7 +64,7 @@ Troque `freio-de-mao` pelo mod que quiser (tabela abaixo). Depois abra uma sess�
 |---|---|---|
 | [tradutor-acoes](mods/tradutor-acoes) | Explica em português simples cada ação ("Editando arquivo X"), sem esconder o comando real | `/tradutor` |
 | [mapa-calor](mods/mapa-calor) | Mapa das pastas do projeto por quantidade/tamanho | `/mapa` |
-| [tema-inema](mods/tema-inema) | Rodapé com marca, projeto e hora, para lives | `/tema on` |
+| [tema-arckhe](mods/tema-arckhe) | Rodapé com marca, projeto e hora, para lives | `/tema on` |
 | [bichinho](mods/bichinho) | Um bichinho que "come" os arquivos lidos (só por diversão) | `/bichinho on` |
 
 Cada pasta tem um README com comandos, opções e **limites honestos** do mod.
@@ -73,7 +73,7 @@ Cada pasta tem um README com comandos, opções e **limites honestos** do mod.
 
 ```bash
 bash scripts/mods-off.sh            # desliga todos os plugins
-bash scripts/mods-off.sh --inema    # remove só os mods deste kit
+bash scripts/mods-off.sh --arckhe    # remove só os mods deste kit
 bash scripts/mods-doctor.sh         # diz quais mods a sua versão ainda aceita
 ```
 
@@ -112,4 +112,4 @@ Rode `bash scripts/mods-doctor.sh`. Se um mod quebrar, desligue com `claude plug
 
 ---
 
-Feito pelo [INEMA.CLUB](https://inema.club): conteúdo aberto e gratuito sobre IA.
+Feito pelo [ARCKHÉ AI](https://arckhe): conteúdo aberto e gratuito sobre IA.

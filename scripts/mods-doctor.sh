@@ -10,7 +10,7 @@ echo "== Plugins instalados"
 claude plugin list 2>/dev/null | sed 's/^/  /'
 echo
 echo "== Mods deste kit (validação contra a versão instalada)"
-for mod in "$RAIZ"/mods/*/; do
+for mod in "$RAIZ"/arckhe-mods/*/; do
   nome="$(basename "$mod")"
   if claude plugin validate "$mod" >/tmp/mods-doctor.$$ 2>&1; then
     echo "  ok      $nome"

@@ -1,12 +1,12 @@
-# inema-mods — Kit INEMA de mods para Claude Code
+# inema-mods — Kit ARCKHÉ AI de mods para Claude Code
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![inema-mods — Kit INEMA de mods para Claude Code](guia/assets/banner-es.jpg)](https://inematds.github.io/inema-mods/guia/es/)
+[![inema-mods — Kit ARCKHÉ AI de mods para Claude Code](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mods/guia/es/)
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/inema-mods/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-mods/guia/es/**
 
 **18 mods listos para usar**, para Claude Code: protecciones contra daños, un panel del contexto, recibo de lo que se creó y otros. Cada mod es un accesorio: lo enciendes, lo usas y lo apagas cuando quieras, sin tocar el motor.
 
@@ -17,7 +17,7 @@ Probado en **Claude Code 2.1.289** (terminal y app de escritorio). La API de mod
 ## Instalar (2 comandos)
 
 ```bash
-claude plugin marketplace add inematds/inema-mods
+claude plugin marketplace add linnoff88-dev/inema-mods
 claude plugin install freio-de-mao@inema-mods
 ```
 
@@ -64,7 +64,7 @@ Cambia `freio-de-mao` (freno de mano) por el mod que quieras (tabla de abajo). D
 |---|---|---|
 | [tradutor-acoes](mods/tradutor-acoes) | (traductor de acciones) Explica en español sencillo cada acción ("Editando archivo X"), sin esconder el comando real | `/tradutor` |
 | [mapa-calor](mods/mapa-calor) | (mapa de calor) Mapa de las carpetas del proyecto por cantidad/tamaño | `/mapa` |
-| [tema-inema](mods/tema-inema) | (tema INEMA) Pie de pantalla con marca, proyecto y hora, para transmisiones en vivo | `/tema on` |
+| [tema-arckhe](mods/tema-arckhe) | (tema ARCKHÉ AI) Pie de pantalla con marca, proyecto y hora, para transmisiones en vivo | `/tema on` |
 | [bichinho](mods/bichinho) | (mascotita) Una mascotita que "se come" los archivos leídos (solo por diversión) | `/bichinho on` |
 
 Cada carpeta tiene un README (en portugués) con comandos, opciones y **límites honestos** del mod.
@@ -73,7 +73,7 @@ Cada carpeta tiene un README (en portugués) con comandos, opciones y **límites
 
 ```bash
 bash scripts/mods-off.sh            # apaga todos los plugins
-bash scripts/mods-off.sh --inema    # quita solo los mods de este kit
+bash scripts/mods-off.sh --arckhe    # quita solo los mods de este kit
 bash scripts/mods-doctor.sh         # dice qué mods acepta todavía tu versión
 ```
 
@@ -112,4 +112,4 @@ Ejecuta `bash scripts/mods-doctor.sh`. Si un mod se rompe, apágalo con `claude 
 
 ---
 
-Hecho por [INEMA.CLUB](https://inema.club): contenido abierto y gratuito sobre IA.
+Hecho por [ARCKHÉ AI](https://arckhe): contenido abierto y gratuito sobre IA.

@@ -37,7 +37,7 @@ No painel: **[atualizar agora]** (tecla `a` com o painel em foco).
 
 - **Pasta fixa**: vazio = execução mais recente em `longrun/` do projeto. Pode apontar para a pasta de uma execução (a que tem `goal.md`) ou para a pasta de outro projeto.
 - **Atualizar a cada (segundos)**: padrão 30 (mínimo 5).
-- **Como criar uma execução longa**: o texto que o painel mostra quando não acha nada. O padrão é o comando do kit execucao-longa do INEMA (`novo-longrun.sh <projeto> <slug>`); troque pelo comando do seu kit, ou por uma instrução sua.
+- **Como criar uma execução longa**: o texto que o painel mostra quando não acha nada. O padrão é o comando do kit execucao-longa do ARCKHÉ AI (`novo-longrun.sh <projeto> <slug>`); troque pelo comando do seu kit, ou por uma instrução sua.
 
 ## Limites (honestos)
 

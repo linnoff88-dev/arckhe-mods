@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>inema-mods — 18 mods prontos para o Claude Code</title>
-<meta name="description" content="Kit INEMA de mods do Claude Code: freio de mão, guarda de colisão, clima do contexto, recibo da sessão e mais 14 acessórios prontos, em português, instalados em 2 comandos.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/inema-mods/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/inema-mods/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/inema-mods/guia/es/">
+<meta name="description" content="Kit ARCKHÉ AI de mods do Claude Code: freio de mão, guarda de colisão, clima do contexto, recibo da sessão e mais 14 acessórios prontos, em português, instalados em 2 comandos.">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-mods/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-mods/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-mods/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -39,8 +40,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -82,7 +83,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -105,9 +106,7 @@
   <a class="brand" href="#top"><span class="emoji">🧩</span> inema-mods</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">O que é</a>
@@ -117,7 +116,7 @@
     <a class="sec" href="#criar">Criar o seu</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/inema-mods" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-mods" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -130,7 +129,7 @@
       <p class="lead">18 mods que você instala em 2 comandos: freio de mão antes de apagar arquivos, aviso quando outra sessão mexeu no mesmo arquivo, o "tempo" do seu contexto, recibo do que foi criado e mais. Nenhum gasta crédito.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/inematds/inema-mods" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-mods" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
     <figure><img src="assets/banner.jpg" alt="Banner: Mods do Claude Code, 18 acessórios prontos em português"></figure>
@@ -171,7 +170,7 @@
 <section id="mods"><div class="wrap">
   <span class="chip">Os 18 mods</span>
   <h2>Escolha os que fazem sentido para você</h2>
-  <p class="sub">Comece pelos três primeiros. Cada um tem README com comandos, opções e limites na <a href="https://github.com/inematds/inema-mods/tree/main/mods" target="_blank" rel="noopener">pasta mods/</a>.</p>
+  <p class="sub">Comece pelos três primeiros. Cada um tem README com comandos, opções e limites na <a href="https://github.com/linnoff88-dev/arckhe-mods/tree/main/mods" target="_blank" rel="noopener">pasta mods/</a>.</p>
   <h3 style="margin:18px 0 12px">Proteção</h3>
   <div class="grid g3">
     <div class="card"><h3>freio-de-mao</h3><p>Antes de <code>rm -rf</code>, <code>git reset --hard</code>, <code>push --force</code>: mede o estrago sem apagar e pergunta Cancelar / Lixeira / Backup e prosseguir / Prosseguir. <code>/freio</code></p></div>
@@ -199,7 +198,7 @@
   <div class="grid g3">
     <div class="card"><h3>tradutor-acoes</h3><p>Explica cada ação em português simples ("Editando arquivo X"), sem esconder o comando real. <code>/tradutor</code></p></div>
     <div class="card"><h3>mapa-calor</h3><p>Mapa das pastas do projeto por quantidade ou tamanho. <code>/mapa</code></p></div>
-    <div class="card"><h3>tema-inema</h3><p>Rodapé com marca, projeto e hora, para lives. <code>/tema on</code></p></div>
+    <div class="card"><h3>tema-arckhe</h3><p>Rodapé com marca, projeto e hora, para lives. <code>/tema on</code></p></div>
     <div class="card"><h3>bichinho</h3><p>Um bichinho que "come" os arquivos lidos. Só por diversão. <code>/bichinho on</code></p></div>
   </div>
 </div></section>
@@ -222,8 +221,8 @@
 
   <div class="step"><div class="b">1</div><div>
     <h3>Adicione o kit</h3>
-    <p>Uma vez só. Isso registra a "loja" de mods do INEMA.</p>
-<pre><span class="k">claude plugin marketplace add inematds/inema-mods</span></pre>
+    <p>Uma vez só. Isso registra a "loja" de mods do ARCKHÉ AI.</p>
+<pre><span class="k">claude plugin marketplace add linnoff88-dev/inema-mods</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
@@ -258,7 +257,7 @@
     <h3>Botão de pânico</h3>
     <p>Algo estranho? Desligue tudo de uma vez, ou só os mods deste kit.</p>
 <pre><span class="k">claude plugin disable --all</span>
-<span class="k">bash scripts/mods-off.sh --inema</span>   <span class="c"># dentro do repo clonado</span>
+<span class="k">bash scripts/mods-off.sh --arckhe</span>   <span class="c"># dentro do repo clonado</span>
 <span class="k">bash scripts/mods-doctor.sh</span>         <span class="c"># quais mods sua versão aceita</span></pre>
   </div></div>
 </div></section>
@@ -277,11 +276,11 @@
   <span class="chip">Criar o seu</span>
   <h2>O melhor mod é o feito para você</h2>
   <p class="sub">O Claude Code cria mods a partir de um pedido em português: digite <code>/plugin-authoring</code> e descreva. Prompts prontos no repo:</p>
-  <div class="card" style="margin-bottom:16px;border-color:var(--amb)"><h3>0. Não sabe qual ligar? Deixe o Claude te entrevistar</h3><p>Cole o prompt no Claude Code: ele faz até 8 perguntas sobre como você trabalha, dá nota aos 18 mods deste kit (e às alternativas de outros kits) e devolve o seu top 3 com o primeiro passo. Só aconselha, não instala nada. <a href="https://github.com/inematds/inema-mods/blob/main/prompts/00-descubra-seu-mod.md" target="_blank" rel="noopener">Prompt</a></p></div>
+  <div class="card" style="margin-bottom:16px;border-color:var(--amb)"><h3>0. Não sabe qual ligar? Deixe o Claude te entrevistar</h3><p>Cole o prompt no Claude Code: ele faz até 8 perguntas sobre como você trabalha, dá nota aos 18 mods deste kit (e às alternativas de outros kits) e devolve o seu top 3 com o primeiro passo. Só aconselha, não instala nada. <a href="https://github.com/linnoff88-dev/arckhe-mods/blob/main/prompts/00-descubra-seu-mod.md" target="_blank" rel="noopener">Prompt</a></p></div>
   <div class="grid g3">
-    <div class="card"><h3>1. Descubra os seus</h3><p>O Claude lê suas últimas 30 sessões e sugere 5 mods que resolvem o que você repete ou erra. <a href="https://github.com/inematds/inema-mods/blob/main/prompts/01-auditoria-sugira-5-mods.md" target="_blank" rel="noopener">Prompt</a></p></div>
-    <div class="card"><h3>2. Previsão do contexto</h3><p>Crie do zero a faixa de sol, nuvem, chuva e tempestade. <a href="https://github.com/inematds/inema-mods/blob/main/prompts/02-criar-mod-previsao-do-contexto.md" target="_blank" rel="noopener">Prompt</a></p></div>
-    <div class="card"><h3>3. Freio de mão</h3><p>Crie do zero o mod que mede o estrago antes de apagar. <a href="https://github.com/inematds/inema-mods/blob/main/prompts/03-criar-mod-freio-de-mao.md" target="_blank" rel="noopener">Prompt</a></p></div>
+    <div class="card"><h3>1. Descubra os seus</h3><p>O Claude lê suas últimas 30 sessões e sugere 5 mods que resolvem o que você repete ou erra. <a href="https://github.com/linnoff88-dev/arckhe-mods/blob/main/prompts/01-auditoria-sugira-5-mods.md" target="_blank" rel="noopener">Prompt</a></p></div>
+    <div class="card"><h3>2. Previsão do contexto</h3><p>Crie do zero a faixa de sol, nuvem, chuva e tempestade. <a href="https://github.com/linnoff88-dev/arckhe-mods/blob/main/prompts/02-criar-mod-previsao-do-contexto.md" target="_blank" rel="noopener">Prompt</a></p></div>
+    <div class="card"><h3>3. Freio de mão</h3><p>Crie do zero o mod que mede o estrago antes de apagar. <a href="https://github.com/linnoff88-dev/arckhe-mods/blob/main/prompts/03-criar-mod-freio-de-mao.md" target="_blank" rel="noopener">Prompt</a></p></div>
   </div>
 </div></section>
 
@@ -298,8 +297,8 @@
   <div class="wrap">
     <div class="pill">Claude Code mods</div><div class="pill">TypeScript</div><div class="pill">18 mods · PT</div>
     <p style="margin-top:18px">inema-mods · conteúdo aberto e gratuito ·
-      <a href="https://github.com/inematds/inema-mods">github.com/inematds/inema-mods</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-mods">github.com/linnoff88-dev/arckhe-mods</a> ·
+      <a href="https://arckhe">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
