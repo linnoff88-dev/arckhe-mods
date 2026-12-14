@@ -1,8 +1,8 @@
-# inema-mods — ARCKHÉ AI kit of Claude Code mods
+# arckhe-mods — ARCKHÉ AI kit of Claude Code mods
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![inema-mods — ARCKHÉ AI kit of Claude Code mods](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mods/guia/en/)
+[![arckhe-mods — ARCKHÉ AI kit of Claude Code mods](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mods/guia/en/)
 
 ## 📖 User guide
 
@@ -17,14 +17,14 @@ Tested on **Claude Code 2.1.289** (terminal and desktop app). The mods API is st
 ## Install (2 commands)
 
 ```bash
-claude plugin marketplace add linnoff88-dev/inema-mods
-claude plugin install freio-de-mao@inema-mods
+claude plugin marketplace add linnoff88-dev/arckhe-mods
+claude plugin install freio-de-mao@arckhe-mods
 ```
 
 Replace `freio-de-mao` (handbrake) with the mod you want (table below). Then open a new session or type `/reload-plugins`.
 
 - Only in this project: add `--scope project`.
-- See what a mod does before installing: `claude plugin details freio-de-mao@inema-mods`, or read `mods/freio-de-mao/hooks/register.tsx`.
+- See what a mod does before installing: `claude plugin details freio-de-mao@arckhe-mods`, or read `mods/freio-de-mao/hooks/register.tsx`.
 - Adjust options (thresholds, lists): `/config` inside Claude Code.
 
 ## The 18 mods
@@ -108,7 +108,7 @@ Rules and API gotchas, learned in practice: [docs/COMO-FAZER-UM-MOD.md](docs/COM
 
 ### When Claude Code updates
 
-Run `bash scripts/mods-doctor.sh`. If a mod breaks, turn it off with `claude plugin disable <name>@inema-mods` and check whether the kit has a new version (`claude plugin marketplace update inema-mods`).
+Run `bash scripts/mods-doctor.sh`. If a mod breaks, turn it off with `claude plugin disable <name>@arckhe-mods` and check whether the kit has a new version (`claude plugin marketplace update arckhe-mods`).
 
 ---
 

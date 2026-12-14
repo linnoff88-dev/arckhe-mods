@@ -1,8 +1,8 @@
-# inema-mods — Kit ARCKHÉ AI de mods para Claude Code
+# arckhe-mods — Kit ARCKHÉ AI de mods para Claude Code
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![inema-mods — Kit ARCKHÉ AI de mods para Claude Code](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mods/guia/es/)
+[![arckhe-mods — Kit ARCKHÉ AI de mods para Claude Code](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mods/guia/es/)
 
 ## 📖 Guía de uso
 
@@ -17,14 +17,14 @@ Probado en **Claude Code 2.1.289** (terminal y app de escritorio). La API de mod
 ## Instalar (2 comandos)
 
 ```bash
-claude plugin marketplace add linnoff88-dev/inema-mods
-claude plugin install freio-de-mao@inema-mods
+claude plugin marketplace add linnoff88-dev/arckhe-mods
+claude plugin install freio-de-mao@arckhe-mods
 ```
 
 Cambia `freio-de-mao` (freno de mano) por el mod que quieras (tabla de abajo). Después abre una sesión nueva o escribe `/reload-plugins`.
 
 - Solo en este proyecto: agrega `--scope project`.
-- Ver qué hace un mod antes de instalarlo: `claude plugin details freio-de-mao@inema-mods`, o lee `mods/freio-de-mao/hooks/register.tsx`.
+- Ver qué hace un mod antes de instalarlo: `claude plugin details freio-de-mao@arckhe-mods`, o lee `mods/freio-de-mao/hooks/register.tsx`.
 - Ajustar opciones (umbrales, listas): `/config` dentro de Claude Code.
 
 ## Los 18 mods
@@ -108,7 +108,7 @@ Reglas y trampas de la API, aprendidas en la práctica: [docs/COMO-FAZER-UM-MOD.
 
 ### Cuando Claude Code se actualice
 
-Ejecuta `bash scripts/mods-doctor.sh`. Si un mod se rompe, apágalo con `claude plugin disable <nombre>@inema-mods` y mira si el kit tiene una versión nueva (`claude plugin marketplace update inema-mods`).
+Ejecuta `bash scripts/mods-doctor.sh`. Si un mod se rompe, apágalo con `claude plugin disable <nombre>@arckhe-mods` y mira si el kit tiene una versión nueva (`claude plugin marketplace update arckhe-mods`).
 
 ---
 

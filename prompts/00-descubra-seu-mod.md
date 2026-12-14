@@ -30,14 +30,14 @@ PASSO 3 · Nota de cada mod (0 a 3 em cada item, some; empate = o mais seguro)
 - Segurança: o que ele alcança (3 = só lê e desenha).
 Antes de pontuar, pergunte: uma configuração, o CLAUDE.md, um hook do settings.json ou uma skill já resolve? Se sim, diga e descarte o mod. Mod é para o que precisa desenhar na tela ou entrar no meio de uma ação.
 
-PASSO 4 · Biblioteca (use só estes; a primeira opção de cada linha é do kit inema-mods, em português)
-Instalação do inema-mods: `claude plugin marketplace add linnoff88-dev/inema-mods` e depois `claude plugin install <mod>@inema-mods`. Nenhum dos 18 chama o modelo, a internet ou serviço pago.
+PASSO 4 · Biblioteca (use só estes; a primeira opção de cada linha é do kit arckhe-mods, em português)
+Instalação do arckhe-mods: `claude plugin marketplace add linnoff88-dev/arckhe-mods` e depois `claude plugin install <mod>@arckhe-mods`. Nenhum dos 18 chama o modelo, a internet ou serviço pago.
 Alternativas:
 - Claude Mods Starter Kit (Prompt Advisers, MIT): `claude plugin marketplace add promptadvisers/claude-mods-starter-kit` e `claude plugin install <mod>@claude-mods-kit`.
 - Oficiais da Anthropic (blast-radius, replay-theater, token-weather): `git clone https://github.com/anthropics/claude-code-playground.git`, `cd claude-code-playground/claude-code/mods` e `claude --plugin-dir ./<mod>` (uma sessão) ou `claude plugin marketplace add ./` e `claude plugin install <mod>@claude-code-playground-mods --scope user`.
 - Comunidade: `claude plugin marketplace add anthropics/claude-plugins-community` e `claude plugin install next-steps@claude-community`.
 
-| Necessidade | inema-mods (primeiro) | Alternativas | Atenção |
+| Necessidade | arckhe-mods (primeiro) | Alternativas | Atenção |
 |---|---|---|---|
 | Medo de rm -rf, reset --hard, push --force | freio-de-mao (/freio) | blast-radius (oficial) | Só segura os comandos que conhece. |
 | Outra sessão ou o editor mexeu no mesmo arquivo | guarda-colisao (/colisao) | — | Pergunta antes de editar. |
@@ -49,7 +49,7 @@ Alternativas:
 | Pagar modelo forte em tarefa fácil | roteador-subagente (/router on) | model-router (kit) | Muda qual modelo trabalha: revise as respostas. |
 | Acompanhar execução longa | painel-longrun (/longrun) | — | Lê os arquivos do longrun. |
 | "O que o Claude criou ou mudou?" | recibo-sessao (/recibo) | changes-receipt, output-tray (kit) | output-tray: abrir/mostrar só no macOS. |
-| "O que eu peço agora?" | proximos-passos (/proximos) | next-steps (comunidade) | next-steps gasta cota (uma resposta curta por turno); o do inema-mods só lê o texto. |
+| "O que eu peço agora?" | proximos-passos (/proximos) | next-steps (comunidade) | next-steps gasta cota (uma resposta curta por turno); o do arckhe-mods só lê o texto. |
 | Voltar a um ponto da conversa | marcador-sessao (/marcar) | session-bookmarks (kit) | — |
 | Ver as edições passo a passo | replay-edicoes (/replay) | replay-theater (oficial) | Só registra edições de arquivo. |
 | Erros que se repetem | registrar-falha (/falha) | — | Escreve no FALHAS.md só quando você aperta. |
